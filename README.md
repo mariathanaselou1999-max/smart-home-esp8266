@@ -6,6 +6,7 @@ A scaled-down smart home controlled from a phone. An ESP8266 hosts a web dashboa
 
 ![Model](Model.jpg)
 ![Dashboard](dashboard.png)
+![Shortcuts](shortcuts.png)
 
 ## Features
 
