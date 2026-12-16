@@ -4,7 +4,8 @@ Bachelor thesis project, Electrical Engineering, Hellenic Mediterranean Universi
 
 A scaled-down smart home controlled from a phone. An ESP8266 hosts a web dashboard and drives lighting, shutters, heating/cooling and a water heater in a cardboard model of a house.
 
-![Model](Model.jpg)
+![Model](Model.jpg) ![Room](room.png) ![Bathroom](bathroom.png)
+![Schematic](schematic.png)
 ![Dashboard](dashboard.png)
 ![Shortcuts](shortcuts.png)
 
